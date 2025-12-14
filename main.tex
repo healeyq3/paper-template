@@ -1,0 +1,123 @@
+\documentclass[12pt]{article}
+\pdfoutput=1
+\usepackage[utf8]{inputenc}
+\usepackage{fullpage}
+\usepackage[small,bf]{caption}
+
+\usepackage{float}
+\usepackage{geometry}
+\usepackage{verbatim}
+\geometry{letterpaper}
+\usepackage{graphicx}
+\usepackage{enumerate, enumitem}
+\usepackage{booktabs}
+\usepackage[
+colorlinks=true,
+citecolor=blue,
+linkcolor=magenta,
+urlcolor=cyan]{hyperref}
+\usepackage{url}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{xparse}
+\usepackage{amsmath,amsfonts}
+\usepackage{bm}
+\input{defs}
+
+\usepackage{listings}
+
+\definecolor{codegreen}{rgb}{0,0.6,0}
+\definecolor{codegray}{rgb}{0.5,0.5,0.5}
+\definecolor{codepurple}{rgb}{0.58,0,0.82}
+\definecolor{backcolour}{rgb}{0.95,0.95,0.92}
+
+\lstdefinestyle{mystyle}{
+    backgroundcolor=\color{backcolour},   
+    commentstyle=\color{codegreen},
+    keywordstyle=\color{magenta},
+    numberstyle=\tiny\color{codegray},
+    stringstyle=\color{codepurple},
+    basicstyle=\ttfamily\small,
+    breakatwhitespace=false,         
+    breaklines=true,                 
+    captionpos=b,                    
+    keepspaces=true,                 
+    numbers=left,                    
+    numbersep=5pt,                  
+    showspaces=false,                
+    showstringspaces=false,
+    showtabs=false,                  
+    tabsize=2
+}
+
+\lstset{style=mystyle}
+\definecolor{seagreen}{rgb}{0.18, 0.55, 0.34}
+\definecolor{mediumviolet-red}{rgb}{0.78, 0.08, 0.52}
+\definecolor{khaki}{rgb}{0.94, 0.9, 0.55}
+
+\lstdefinelanguage{mypython}
+{
+	keywords=[1]{from, import, assert, not, print},
+	keywordstyle=[1]{\color{mediumviolet-red}},
+	keywords=[2]{surecr, torch, cp, lo, pl},
+	keywordstyle=[2]{\color{seagreen}},
+	numbers=none,
+	upquote=true,
+	showstringspaces=false,
+	basicstyle=\ttfamily,
+	columns=fullflexible,
+	keepspaces=true,
+	emph={True,False,as,def,return,float,class,match,switch,len},
+	emphstyle={\color{seagreen}},
+	frame=trBL,
+	belowskip=1em,
+	aboveskip=1em,
+	captionpos=b
+}
+
+
+\usetikzlibrary{math}
+
+
+\usepackage{textcomp}
+\newcommand{\qoh}[1]{{\color{seagreen} [Quill: #1]}}
+
+\begin{document}
+
+\title{Your title here}
+\author{
+	Author 1\thanks{author1@gmail.com}
+	\and
+	Author 2 \thanks{\{author2, author3\}@some-address.edu, Department of something, Some University}
+	\and
+	Author 3 \footnotemark[2]
+}
+\date{\today}
+
+\maketitle
+
+\begin{abstract}
+Want to put an abstract here?
+\end{abstract}
+
+\clearpage
+
+\tableofcontents
+
+\clearpage
+
+\section{Introduction}
+
+\subsection{Our contribution}
+
+
+\clearpage
+\appendix
+
+\section{First appendix section}\label{sec:appendix-A}
+
+\bibliographystyle{abbrv}
+\bibliography{./refs}
+
+
+\end{document}
